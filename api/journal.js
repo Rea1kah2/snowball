@@ -1,21 +1,19 @@
 import crypto from 'node:crypto';
+import { neon } from '@neondatabase/serverless';
 import { DOC_VERSION, emptyDoc } from '../lib/store.js';
 
-const REDIS_KEY = 'snowball:v1:doc';
+const DOC_ID = 'snowball:v1:doc';
 const MAX_BODY_BYTES = 900 * 1024;
 
-function getKvCredentials() {
-  const url =
-    process.env.KV_REST_API_URL ||
-    process.env.UPSTASH_REDIS_REST_URL ||
-    process.env.STORAGE_KV_REST_API_URL ||
-    process.env.VERCEL_KV_REST_API_URL;
-  const token =
-    process.env.KV_REST_API_TOKEN ||
-    process.env.UPSTASH_REDIS_REST_TOKEN ||
-    process.env.STORAGE_KV_REST_API_TOKEN ||
-    process.env.VERCEL_KV_REST_API_TOKEN;
-  return { url, token };
+export function getDatabaseUrl() {
+  return (
+    process.env.DATABASE_URL ||
+    process.env.POSTGRES_URL ||
+    process.env.NEON_DATABASE_URL ||
+    process.env.STORAGE_DATABASE_URL ||
+    process.env.STORAGE_POSTGRES_URL ||
+    ''
+  );
 }
 
 function safeEqual(a, b) {
@@ -42,90 +40,103 @@ function checkAuth(req) {
   return { ok: true };
 }
 
-async function kvCommand(args) {
-  const { url, token } = getKvCredentials();
-  if (!url || !token) {
-    const err = new Error('Upstash Redis credentials not configured');
+function defaultGetSql() {
+  const url = getDatabaseUrl();
+  if (!url) {
+    const err = new Error('Server misconfigured: DATABASE_URL not set');
     err.status = 500;
     throw err;
   }
-  const base = url.replace(/\/+$/, '');
-  const res = await fetch(`${base}/`, {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${token}`,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(args)
-  });
-  if (!res.ok) {
-    const err = new Error(`Upstash error: HTTP ${res.status}`);
-    err.status = 502;
-    throw err;
-  }
-  return res.json();
+  return neon(url);
 }
 
-export default async function handler(req, res) {
-  res.setHeader('Cache-Control', 'no-store, max-age=0');
-  res.setHeader('Access-Control-Allow-Origin', '*');
-  res.setHeader('Access-Control-Allow-Methods', 'GET, PUT, OPTIONS');
-  res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
+export function createHandler(getSql = defaultGetSql) {
+  let tableReady = false;
 
-  if (req.method === 'OPTIONS') {
-    return res.status(200).end();
+  async function ensureTable(sql) {
+    if (tableReady) return;
+    await sql`
+      CREATE TABLE IF NOT EXISTS snowball_docs (
+        id TEXT PRIMARY KEY,
+        doc JSONB NOT NULL,
+        updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+      )
+    `;
+    tableReady = true;
   }
 
-  const auth = checkAuth(req);
-  if (!auth.ok) {
-    return res.status(auth.status).json({ error: auth.error });
-  }
+  return async function handler(req, res) {
+    res.setHeader('Cache-Control', 'no-store, max-age=0');
+    res.setHeader('Access-Control-Allow-Origin', '*');
+    res.setHeader('Access-Control-Allow-Methods', 'GET, PUT, OPTIONS');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
 
-  try {
-    if (req.method === 'GET') {
-      const data = await kvCommand(['GET', REDIS_KEY]);
-      if (!data || data.result == null) {
-        return res.status(200).json(emptyDoc());
-      }
-      const parsed =
-        typeof data.result === 'string' ? JSON.parse(data.result) : data.result;
-      return res.status(200).json(parsed);
+    if (req.method === 'OPTIONS') {
+      return res.status(200).end();
     }
 
-    if (req.method === 'PUT') {
-      const rawBody =
-        typeof req.body === 'string' ? req.body : JSON.stringify(req.body ?? null);
-      if (Buffer.byteLength(rawBody, 'utf8') > MAX_BODY_BYTES) {
-        return res.status(413).json({ error: 'Payload too large (max 900KB)' });
-      }
-      let doc;
-      try {
-        doc = typeof req.body === 'string' ? JSON.parse(req.body) : req.body;
-      } catch {
-        return res.status(400).json({ error: 'Invalid JSON body' });
-      }
-      if (
-        !doc ||
-        typeof doc !== 'object' ||
-        doc.version !== DOC_VERSION ||
-        !Array.isArray(doc.notes)
-      ) {
-        return res
-          .status(400)
-          .json({ error: 'Invalid document: version must be 1 and notes must be an array' });
-      }
-      const cleanDoc = {
-        version: DOC_VERSION,
-        notes: doc.notes,
-        reviews: Array.isArray(doc.reviews) ? doc.reviews : []
-      };
-      await kvCommand(['SET', REDIS_KEY, JSON.stringify(cleanDoc)]);
-      return res.status(200).json({ ok: true, notes: cleanDoc.notes.length });
+    const auth = checkAuth(req);
+    if (!auth.ok) {
+      return res.status(auth.status).json({ error: auth.error });
     }
 
-    return res.status(405).json({ error: 'Method not allowed' });
-  } catch (err) {
-    const status = err.status || 500;
-    return res.status(status).json({ error: err.message || 'Internal server error' });
-  }
+    try {
+      const sql = getSql();
+      await ensureTable(sql);
+
+      if (req.method === 'GET') {
+        const rows = await sql`SELECT doc FROM snowball_docs WHERE id = ${DOC_ID}`;
+        if (!rows || rows.length === 0 || rows[0]?.doc == null) {
+          return res.status(200).json(emptyDoc());
+        }
+        const parsed =
+          typeof rows[0].doc === 'string' ? JSON.parse(rows[0].doc) : rows[0].doc;
+        return res.status(200).json(parsed);
+      }
+
+      if (req.method === 'PUT') {
+        const rawBody =
+          typeof req.body === 'string' ? req.body : JSON.stringify(req.body ?? null);
+        if (Buffer.byteLength(rawBody, 'utf8') > MAX_BODY_BYTES) {
+          return res.status(413).json({ error: 'Payload too large (max 900KB)' });
+        }
+        let doc;
+        try {
+          doc = typeof req.body === 'string' ? JSON.parse(req.body) : req.body;
+        } catch {
+          return res.status(400).json({ error: 'Invalid JSON body' });
+        }
+        if (
+          !doc ||
+          typeof doc !== 'object' ||
+          doc.version !== DOC_VERSION ||
+          !Array.isArray(doc.notes)
+        ) {
+          return res
+            .status(400)
+            .json({ error: 'Invalid document: version must be 1 and notes must be an array' });
+        }
+        const cleanDoc = {
+          version: DOC_VERSION,
+          notes: doc.notes,
+          reviews: Array.isArray(doc.reviews) ? doc.reviews : []
+        };
+        const payload = JSON.stringify(cleanDoc);
+        await sql`
+          INSERT INTO snowball_docs (id, doc, updated_at)
+          VALUES (${DOC_ID}, ${payload}::jsonb, NOW())
+          ON CONFLICT (id)
+          DO UPDATE SET doc = EXCLUDED.doc, updated_at = NOW()
+        `;
+        return res.status(200).json({ ok: true, notes: cleanDoc.notes.length });
+      }
+
+      return res.status(405).json({ error: 'Method not allowed' });
+    } catch (err) {
+      const status = err.status || 500;
+      return res.status(status).json({ error: err.message || 'Internal server error' });
+    }
+  };
 }
+
+export default createHandler();

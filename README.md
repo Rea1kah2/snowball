@@ -8,36 +8,30 @@ Jurnal harian lokal-dulu (PWA) yang terinspirasi dari 6 prinsip Warren Buffett. 
 
 - **Hari ini**: pilih bebas mau mencatat apa (*Belajar apa hari ini?*, *Udah berbuat baik apa?*, *1% lebih baik di mana?*), plus **Go deeper** buat refleksi pakai 1 dari 6 prinsip Buffett. Isi satu saja sudah kehitung hari aktif.
 - **Snowball counter**: total catatan yang terus bertumbuh tanpa streak yang bikin stres kalau bolong sehari.
-- **Jejak**: tampilan *Timeline* dengan kalender titik per bulan + tampilan *Mingguan* untuk refleksi akhir minggu.
+- **Jejak**: tampilan *Timeline* dengan pencarian kata kunci + kalender titik per bulan, serta tampilan *Mingguan* untuk refleksi akhir minggu.
 - **Prinsip**: 6 prinsip Buffett dengan versi praktis harian dan kutipan aslinya.
 - **Lokal-dulu + sync cloud opsional**: langsung bisa dipakai tanpa login. Kalau mau sinkron antar perangkat, tinggal sambungin passcode di Pengaturan.
 
 ## Menjalankan lokal
 
 ```bash
+npm install
 npm test
 npm run dev
 # buka http://localhost:5173
 ```
 
-## Deploy ke Vercel + Upstash Redis
+## Deploy ke Vercel + Neon Postgres (Gratis)
 
-1. Login dan deploy pertama kali:
-   ```bash
-   npx vercel login
-   npx vercel
-   ```
-   *(Atau push ke repo GitHub lalu import dari dashboard Vercel, seperti proyek Almi.)*
-2. Tambah database Upstash Redis:
-   - Di dashboard proyek Vercel, buka tab **Storage** → **Browse Marketplace** → pilih **Upstash Redis**.
-   - Buat database baru dan hubungkan ke proyek ini (Vercel otomatis menyuntikkan env `KV_REST_API_URL` dan `KV_REST_API_TOKEN` atau `UPSTASH_REDIS_REST_*`).
+1. Import repo GitHub ke Vercel (`https://vercel.com/new` → pilih repo `snowball` → **Deploy**).
+2. Tambah database **Neon Postgres** (gratis):
+   - Di dashboard proyek Vercel, buka tab **Storage** → **Create Database** / **Browse Marketplace** → pilih **Neon** (Serverless Postgres).
+   - Buat database gratis (region terdekat, mis. Singapore) dan hubungkan ke proyek ini. Vercel otomatis menyuntikkan env `DATABASE_URL` (atau `POSTGRES_URL`).
+   - Tabel `snowball_docs` akan dibuat otomatis saat request pertama berhasil.
 3. Set passcode pribadi di **Settings → Environment Variables**:
    - Nama: `SNOWBALL_PASSCODE`
    - Nilai: passcode pilihanmu (jangan pernah commit nilai ini ke git).
-4. Deploy ke produksi:
-   ```bash
-   npx vercel --prod
-   ```
+4. **Redeploy** proyek di tab **Deployments** (`...` → **Redeploy**) supaya env baru terbaca.
 5. Uji endpoint API (ganti `<URL>` dan `<PASSCODE>`):
    ```bash
    # Harus 401
