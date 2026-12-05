@@ -1,0 +1,249 @@
+{
+  "pid": 7399,
+  "port": 51953,
+  "targetId": "E46E6D509C02830E82347CD95AE05C71",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mobile": true,
+  "startUrl": "http://localhost:5173",
+  "url": "http://localhost:5173/",
+  "step": 6,
+  "lastSnap": {
+    "step": 5,
+    "url": "http://localhost:5173/",
+    "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p3-penjelajah-coba-coba-r1/t5/steps/005.jpg",
+    "dom_hash": "b9bfeb3aa76d",
+    "elements": [
+      {
+        "ref": "e1",
+        "tag": "button",
+        "role": "button",
+        "label": "Pengaturan",
+        "bbox": {
+          "x": 330,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e2",
+        "tag": "button",
+        "role": "button",
+        "label": "21 Desember 2026",
+        "bbox": {
+          "x": 29,
+          "y": 65,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e3",
+        "tag": "button",
+        "role": "button",
+        "label": "22 Desember 2026",
+        "bbox": {
+          "x": 77,
+          "y": 65,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e4",
+        "tag": "button",
+        "role": "button",
+        "label": "23 Desember 2026",
+        "bbox": {
+          "x": 125,
+          "y": 65,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e5",
+        "tag": "button",
+        "role": "button",
+        "label": "24 Desember 2026",
+        "bbox": {
+          "x": 173,
+          "y": 65,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e6",
+        "tag": "button",
+        "role": "button",
+        "label": "25 Desember 2026",
+        "bbox": {
+          "x": 221,
+          "y": 65,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e7",
+        "tag": "button",
+        "role": "button",
+        "label": "26 Desember 2026",
+        "bbox": {
+          "x": 269,
+          "y": 65,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e8",
+        "tag": "button",
+        "role": "button",
+        "label": "27 Desember 2026",
+        "bbox": {
+          "x": 317,
+          "y": 65,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e9",
+        "tag": "button",
+        "role": "button",
+        "label": "28 Desember 2026",
+        "bbox": {
+          "x": 29,
+          "y": 113,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e10",
+        "tag": "button",
+        "role": "button",
+        "label": "29 Desember 2026",
+        "bbox": {
+          "x": 77,
+          "y": 113,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e11",
+        "tag": "button",
+        "role": "button",
+        "label": "30 Desember 2026",
+        "bbox": {
+          "x": 125,
+          "y": 113,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e12",
+        "tag": "button",
+        "role": "button",
+        "label": "31 Desember 2026",
+        "bbox": {
+          "x": 173,
+          "y": 113,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e13",
+        "tag": "button",
+        "role": "button",
+        "label": "1% lebih baik 08:30 Pagi ini sempat jalan kaki 20 menit sebelum buka laptop, badan terasa ",
+        "bbox": {
+          "x": 17,
+          "y": 218,
+          "w": 356,
+          "h": 99
+        }
+      },
+      {
+        "ref": "e14",
+        "tag": "button",
+        "role": "button",
+        "label": "Belajar 19:40 Eksperimen bikin kopi pour-over pakai rasio 1:15 di rumah, ternyata suhu air",
+        "bbox": {
+          "x": 17,
+          "y": 362,
+          "w": 356,
+          "h": 121
+        }
+      },
+      {
+        "ref": "e15",
+        "tag": "button",
+        "role": "button",
+        "label": "Kebaikan 21:10 Bantu ibu beresin file foto lama di HP-nya dan pindahin ke album rapi biar ",
+        "bbox": {
+          "x": 17,
+          "y": 528,
+          "w": 356,
+          "h": 99
+        }
+      },
+      {
+        "ref": "e16",
+        "tag": "button",
+        "role": "button",
+        "label": "One-foot hurdles 13:20 Daripada maksain rombak seluruh slide presentasi semalaman, aku fok",
+        "bbox": {
+          "x": 17,
+          "y": 671,
+          "w": 356,
+          "h": 121
+        }
+      },
+      {
+        "ref": "e17",
+        "tag": "button",
+        "role": "button",
+        "label": "Hari ini",
+        "bbox": {
+          "x": 0,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      },
+      {
+        "ref": "e18",
+        "tag": "button",
+        "role": "button",
+        "label": "Jejak",
+        "bbox": {
+          "x": 130,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      },
+      {
+        "ref": "e19",
+        "tag": "button",
+        "role": "button",
+        "label": "Prinsip",
+        "bbox": {
+          "x": 260,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      }
+    ]
+  }
+}

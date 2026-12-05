@@ -1,4 +1,4 @@
-const CACHE_NAME = 'snowball-v1';
+const CACHE_NAME = 'snowball-v2';
 const APP_SHELL = [
   './',
   './index.html',

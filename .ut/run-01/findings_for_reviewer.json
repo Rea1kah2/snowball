@@ -1,0 +1,180 @@
+[
+  {
+    "id": "F1",
+    "title": "Kartu catatan tidak memiliki penanda visual untuk menyunting",
+    "severity": 4,
+    "frequency": "2/3 persona, 4/6 putaran t5 (gagal tugas pada 1/3 persona, 2/6 putaran t5)",
+    "evidence": [
+      {
+        "persona": "p2-pengamat-hati-hati",
+        "run": 1,
+        "task": "t5",
+        "step": 3,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p2-pengamat-hati-hati-r1/t5/steps/002.jpg",
+        "quote": "Catatan kemarin (4 Des) tentang kopi pour-over dengan typo sangta sudah ketemu di daftar, tetapi kartu catatannya polos tanpa tombol Ubah/Edit, ikon pensil, atau petunjuk bisa diketuk. Saya ragu mengetuk langsung teks catatan karena takut malah menghapus atau merusak catatan."
+      },
+      {
+        "persona": "p2-pengamat-hati-hati",
+        "run": 1,
+        "task": "t5",
+        "step": 7,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p2-pengamat-hati-hati-r1/t5/steps/006.jpg",
+        "quote": "Baik di tab Timeline maupun Mingguan pada halaman Jejak, catatan tanggal 4 Des tentang kopi pour-over dengan kata sangta hanya tampil sebagai teks paragraf biasa di dalam kotak tanpa tombol Ubah/Edit, tanpa ikon pensil, dan tanpa tanda panah. Tidak ada kontrol berlabel jelas untuk menyunting catatan."
+      },
+      {
+        "persona": "p2-pengamat-hati-hati",
+        "run": 2,
+        "task": "t5",
+        "step": 5,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p2-pengamat-hati-hati-r2/t5/steps/004.jpg",
+        "quote": "Setelah memilih tanggal 4 Desember di kalender, muncul filter Menampilkan Jumat, 4 Des 2026 dengan kartu catatan kopi pour-over (typo sangta), tetapi tetap tidak ada tombol berlabel Ubah atau Edit maupun ikon sunting pada kartu tersebut."
+      },
+      {
+        "persona": "p3-penjelajah-coba-coba",
+        "run": 1,
+        "task": "t5",
+        "step": 3,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p3-penjelajah-coba-coba-r1/t5/steps/002.jpg",
+        "quote": "Ketemu kartu catatan Kemarin, 4 Des dengan teks: Eksperimen bikin kopi pour-over pakai rasio 1:15 di rumah, ternyata suhu air sangta berpengaruh ke rasa. Tidak ada ikon pensil atau titik tiga di kartunya."
+      },
+      {
+        "persona": "p3-penjelajah-coba-coba",
+        "run": 2,
+        "task": "t5",
+        "step": 3,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p3-penjelajah-coba-coba-r2/t5/steps/002.jpg",
+        "quote": "Kartu catatan Kemarin, 4 Des: Eksperimen bikin kopi pour-over pakai rasio 1:15 di rumah, ternyata suhu air sangta berpengaruh ke rasa. Tidak ada ikon pensil atau titik tiga di kartunya."
+      }
+    ],
+    "likely_cause": "Komponen kartu catatan di tab Jejak (baik tampilan Timeline, filter tanggal kalender, maupun sub-tab Mingguan) serta tab Hari ini hanya merender badge kategori, waktu/tanggal, dan paragraf teks dalam kotak datar tanpa ikon pensil, tombol 'Edit'/'Ubah', ikon titik tiga, maupun chevron. Karena pembukaan sheet 'Edit catatan' sepenuhnya mengandalkan interaksi implisit (mengetuk badan kartu), kartu terlihat seperti blok teks statis yang hanya bisa dibaca.",
+    "recommendation": "Tambahkan penanda aksi sunting yang eksplisit pada setiap kartu catatan—misalnya tombol teks halus 'Edit' atau ikon pensil di sudut kanan atas sejajar dengan waktu (dengan area sentuh minimal 44x44 pt)—sambil tetap mempertahankan kemampuan mengetuk seluruh kartu untuk membuka sheet Edit catatan."
+  },
+  {
+    "id": "F2",
+    "title": "Tab Jejak belum menyediakan pencarian kata kunci untuk menemukan catatan lama",
+    "severity": 2,
+    "frequency": "2/3 persona, 4/6 putaran t4 (3/6 putaran menyebut ketiadaan pencarian; 2/6 putaran melakukan coba-coba klik tanggal kalender)",
+    "evidence": [
+      {
+        "persona": "p1-pencatat-kilat",
+        "run": 1,
+        "task": "t4",
+        "step": 2,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p1-pencatat-kilat-r1/t4/steps/001.jpg",
+        "quote": "Halaman Jejak dengan tab Timeline/Mingguan, kalender Desember 2026 (titik hijau tanggal 1-5), dan daftar catatan mulai dari 5 Des dan 4 Des di bawahnya. Tidak ada kotak pencarian."
+      },
+      {
+        "persona": "p1-pencatat-kilat",
+        "run": 2,
+        "task": "t4",
+        "step": 2,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p1-pencatat-kilat-r2/t4/steps/001.jpg",
+        "quote": "Halaman Jejak ada kalender Desember 2026 (tanggal 1-5 ada titik hijau) dan di bawahnya mulai kelihatan daftar catatan (Hari ini 5 Des, Kemarin 4 Des). Tidak ada kolom pencarian."
+      },
+      {
+        "persona": "p3-penjelajah-coba-coba",
+        "run": 1,
+        "task": "t4",
+        "step": 2,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p3-penjelajah-coba-coba-r1/t4/steps/001.jpg",
+        "quote": "Halaman Jejak menampilkan kalender Desember 2026 (tanggal 1-5 ada titik hijau) dan daftar catatan di bawahnya. Tidak ada ikon kaca pembesar untuk cari teks."
+      },
+      {
+        "persona": "p3-penjelajah-coba-coba",
+        "run": 1,
+        "task": "t4",
+        "step": 4,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p3-penjelajah-coba-coba-r1/t4/steps/003.jpg",
+        "quote": "Tanggal 29 Nov berisi catatan Kebaikan soal sup untuk tetangga, bukan soal Raka dan buku keuangan."
+      },
+      {
+        "persona": "p3-penjelajah-coba-coba",
+        "run": 2,
+        "task": "t4",
+        "step": 4,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p3-penjelajah-coba-coba-r2/t4/steps/003.jpg",
+        "quote": "Tanggal 29 Nov hanya berisi catatan Kebaikan soal masakin sup tetangga, bukan obrolan bareng Raka"
+      }
+    ],
+    "likely_cause": "Halaman Jejak hanya menyediakan navigasi berbasis waktu (gulir kronologis Timeline, filter tanggal pada kalender bulanan, dan ringkasan Mingguan) tanpa input pencarian teks atau filter topik/kategori. Saat pengguna hanya mengingat topik atau nama orang tanpa ingat tanggal pastinya, mereka harus memindai daftar satu per satu atau menebak tanggal bertitik hijau di kalender.",
+    "recommendation": "Tambahkan kolom pencarian kata kunci sederhana di bagian atas tab Jejak (di bawah atau sejajar segmented control Timeline/Mingguan) untuk menyaring catatan secara instan berdasarkan teks isi maupun kategori/prinsip."
+  },
+  {
+    "id": "F3",
+    "title": "Menyimpan refleksi dari tab Prinsip membiarkan pengguna tetap di tab Prinsip tanpa menampilkan catatan yang baru dibuat",
+    "severity": 2,
+    "frequency": "1/3 persona, 2/6 putaran t3 (2/2 putaran yang memulai refleksi dari tab Prinsip)",
+    "evidence": [
+      {
+        "persona": "p3-penjelajah-coba-coba",
+        "run": 1,
+        "task": "t3",
+        "step": 6,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p3-penjelajah-coba-coba-r1/t3/steps/005.jpg",
+        "quote": "Toast Catatan tersimpan muncul di tab Prinsip."
+      },
+      {
+        "persona": "p3-penjelajah-coba-coba",
+        "run": 2,
+        "task": "t3",
+        "step": 6,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p3-penjelajah-coba-coba-r2/t3/steps/005.jpg",
+        "quote": "Muncul notifikasi Catatan tersimpan. Bola saljumu nambah! tapi layar masih di tab Prinsip"
+      }
+    ],
+    "likely_cause": "Ketika sheet penulisan refleksi dibuka lewat tab Prinsip ('Pakai buat refleksi') lalu disimpan, aplikasi hanya menutup sheet dan memunculkan toast sementara tanpa memindahkan pengguna ke tab Hari ini ataupun menyediakan tombol aksi 'Lihat' pada toast. Akibatnya layar kembali ke daftar 6 prinsip statis yang tidak memperlihatkan bukti catatan baru setelah toast menghilang.",
+    "recommendation": "Setelah pengguna menyimpan refleksi yang dimulai dari tab Prinsip, arahkan otomatis ke tab Hari ini (atau tampilkan tombol aksi 'Lihat catatan' di dalam toast konfirmasi) agar catatan refleksi yang baru tersimpan langsung terlihat tanpa langkah navigasi manual tambahan."
+  },
+  {
+    "id": "F4",
+    "title": "Judul prinsip di pemilih refleksi Go deeper didominasi istilah bahasa Inggris tanpa label ringkas bahasa Indonesia",
+    "severity": 1,
+    "frequency": "2/3 persona, 3/6 putaran t3",
+    "evidence": [
+      {
+        "persona": "p1-pencatat-kilat",
+        "run": 1,
+        "task": "t3",
+        "step": 2,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p1-pencatat-kilat-r1/t3/steps/001.jpg",
+        "quote": "Daftar 6 prinsip buat refleksi, yang atas pakai istilah Inggris semua yang gak familiar, yang paling bawah Risiko terukur paling jelas bahasanya"
+      },
+      {
+        "persona": "p1-pencatat-kilat",
+        "run": 2,
+        "task": "t3",
+        "step": 2,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p1-pencatat-kilat-r2/t3/steps/001.jpg",
+        "quote": "Daftar 6 prinsip, kebanyakan pakai istilah bahasa Inggris kayak Inner Scorecard, Circle of Competence, One-foot hurdles, Never risk ruin. Paling bawah ada Risiko terukur yang bahasa Indonesia jelas"
+      },
+      {
+        "persona": "p2-pengamat-hati-hati",
+        "run": 1,
+        "task": "t3",
+        "step": 2,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p2-pengamat-hati-hati-r1/t3/steps/001.jpg",
+        "quote": "Modal Pilih prinsip buat refleksi berisi 6 pilihan prinsip. Sebagian judul memakai istilah bahasa Inggris atau kiasan seperti Inner Scorecard, One-foot hurdles, Never risk ruin, tapi yang paling bawah berjudul Risiko terukur dengan pertanyaan Risiko apa yang aku ambil hari ini, dan kalau gagal aku masih aman gak?."
+      }
+    ],
+    "likely_cause": "Pada tab Prinsip, tiap prinsip sudah dilengkapi subjudul singkat berbahasa Indonesia ('Standar diri', 'Kebiasaan kecil', 'Batas paham', 'Masalah gampang', 'Jangan sampai hancur'). Namun pada bottom sheet 'Pilih prinsip buat refleksi' (dari tombol 'Go deeper'), subjudul ringkas bahasa Indonesia tersebut tidak ditampilkan—hanya judul tebal berbahasa Inggris ('Inner Scorecard', 'Circle of Competence', 'One-foot hurdles', 'Never risk ruin') diikuti pertanyaan panjang berwarna abu-abu redup. Hanya opsi terakhir ('Risiko terukur') yang judul utamanya berbahasa Indonesia.",
+    "recommendation": "Tampilkan padanan ringkas bahasa Indonesia sebagai judul utama (atau berdampingan langsung di baris judul, mis. 'Standar diri — Inner Scorecard', 'Batas paham — Circle of Competence') pada sheet 'Pilih prinsip buat refleksi', serta pertimbangkan melokalkan label tombol 'Go deeper' agar konsisten dengan bahasa antarmuka lainnya."
+  },
+  {
+    "id": "F5",
+    "title": "Filter tanggal kalender di tab Jejak mendorong hasil catatan mepet ke bilah navigasi bawah sehingga catatan lanjutan tersembunyi",
+    "severity": 1,
+    "frequency": "1/3 persona, 1/6 putaran t4",
+    "evidence": [
+      {
+        "persona": "p3-penjelajah-coba-coba",
+        "run": 2,
+        "task": "t4",
+        "step": 5,
+        "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p3-penjelajah-coba-coba-r2/t4/steps/004.jpg",
+        "quote": "Kartu catatan tanggal 26 Nov menampilkan teks Obrolan bareng Raka soal buku The Psychology of Money: menabung tanpa tujuan spesifik tetap penting buat beli fleksibilitas waktu, bagian bawah kartu agak mepet nav bar"
+      }
+    ],
+    "likely_cause": "Di viewport ponsel 390x844, kombinasi header, segmented control Timeline/Mingguan, grid kalender bulanan (5–6 baris minggu), dan banner 'Menampilkan [Tanggal] | Tampilkan semua' memakan sekitar tiga perempat tinggi layar. Saat pengguna mengetuk satu tanggal di kalender, halaman tidak menggulir otomatis ke daftar catatan hasil filter dan kalender tidak menciut, sehingga kartu catatan pertama mepet/terpotong di tepi bilah navigasi bawah dan catatan kedua pada hari yang sama (seperti catatan 'Circle of Competence' 11:15 pada 26 Nov) sepenuhnya tersembunyi di bawah lipatan tanpa penanda jumlah catatan.",
+    "recommendation": "Saat pengguna mengetuk tanggal di kalender, gulir layar secara halus menuju area hasil filter (atau tampilkan jumlah catatan pada banner filter, mis. '2 catatan pada Kamis, 26 Nov 2026') agar kartu pertama tidak mepet bilah navigasi bawah dan pengguna langsung tahu jika ada lebih dari satu catatan pada tanggal tersebut."
+  }
+]

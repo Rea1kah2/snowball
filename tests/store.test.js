@@ -5,6 +5,7 @@ import {
   addNote,
   deleteNote,
   emptyDoc,
+  filterNotes,
   getReview,
   isoWeekKey,
   localDateKey,
@@ -123,4 +124,17 @@ test('upsertReview stores and merges weekly reviews', () => {
 test('localDateKey formats local date without UTC shift', () => {
   const d = new Date(2026, 11, 5, 0, 15, 0); // Dec 5, 2026 00:15 local
   assert.equal(localDateKey(d), '2026-12-05');
+});
+
+test('filterNotes matches note text and optional metadata case-insensitively', () => {
+  let doc = emptyDoc();
+  doc = addNote(doc, { id: 'f1', date: '2026-11-26', type: 'learned', text: 'Obrolan bareng Raka soal buku keuangan' });
+  doc = addNote(doc, { id: 'f2', date: '2026-12-04', type: 'deeper', principleId: 6, text: 'Ambil proyek sampingan dengan batas aman' });
+
+  assert.equal(filterNotes(doc, '').length, 2);
+  assert.deepEqual(filterNotes(doc, 'raka').map((n) => n.id), ['f1']);
+  assert.deepEqual(
+    filterNotes(doc, 'risiko', (n) => (n.principleId === 6 ? 'Risiko terukur' : '')).map((n) => n.id),
+    ['f2']
+  );
 });

@@ -1,0 +1,107 @@
+
+DevTools listening on ws://127.0.0.1:54315/devtools/browser/93bb6e7d-e03d-4a97-934c-a627e358de8e
+[11845:156127:1205/181118.367255:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Error) eglQueryDeviceAttribEXT: Bad attribute.
+[11845:156127:1205/181118.368600:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156205:1205/181118.368809:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156127:1205/181118.370388:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Error) eglQueryDeviceAttribEXT: Bad attribute.
+[11845:156127:1205/181118.370514:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156205:1205/181118.370662:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156127:1205/181118.371888:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Error) eglQueryDeviceAttribEXT: Bad attribute.
+[11845:156127:1205/181118.372011:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156205:1205/181118.372187:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156127:1205/181119.656608:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Error) eglQueryDeviceAttribEXT: Bad attribute.
+[11845:156127:1205/181119.657099:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156205:1205/181119.657291:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156127:1205/181122.895622:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Error) eglQueryDeviceAttribEXT: Bad attribute.
+[11845:156127:1205/181122.895758:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156205:1205/181122.895903:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+[11845:156127:1205/181131.627935:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Error) eglQueryDeviceAttribEXT: Bad attribute.
+[11845:156127:1205/181131.628084:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156205:1205/181131.628254:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156127:1205/181132.263564:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Error) eglQueryDeviceAttribEXT: Bad attribute.
+[11845:156127:1205/181132.263697:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156205:1205/181132.263865:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11839:156125:1205/181132.413849:ERROR:base/process/process_mac.cc:53] task_policy_set TASK_CATEGORY_POLICY: (os/kern) invalid argument (4)
+[11839:156125:1205/181132.413960:ERROR:base/process/process_mac.cc:98] task_policy_set TASK_SUPPRESSION_POLICY: (os/kern) invalid argument (4)
+[11839:156125:1205/181132.414016:ERROR:base/process/process_mac.cc:53] task_policy_set TASK_CATEGORY_POLICY: (os/kern) invalid argument (4)
+[11839:156125:1205/181132.414060:ERROR:base/process/process_mac.cc:98] task_policy_set TASK_SUPPRESSION_POLICY: (os/kern) invalid argument (4)
+[11845:156127:1205/181132.552671:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Error) eglQueryDeviceAttribEXT: Bad attribute.
+[11845:156127:1205/181132.552794:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156205:1205/181132.552924:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156127:1205/181133.300681:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Error) eglQueryDeviceAttribEXT: Bad attribute.
+[11845:156127:1205/181133.300877:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156205:1205/181133.301038:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11839:156125:1205/181133.456745:ERROR:base/process/process_mac.cc:53] task_policy_set TASK_CATEGORY_POLICY: (os/kern) invalid argument (4)
+[11839:156125:1205/181133.456814:ERROR:base/process/process_mac.cc:98] task_policy_set TASK_SUPPRESSION_POLICY: (os/kern) invalid argument (4)
+[11839:156125:1205/181133.456857:ERROR:base/process/process_mac.cc:53] task_policy_set TASK_CATEGORY_POLICY: (os/kern) invalid argument (4)
+[11839:156125:1205/181133.456891:ERROR:base/process/process_mac.cc:98] task_policy_set TASK_SUPPRESSION_POLICY: (os/kern) invalid argument (4)
+[11845:156127:1205/181133.546934:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Error) eglQueryDeviceAttribEXT: Bad attribute.
+[11845:156127:1205/181133.547649:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156205:1205/181133.547807:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156127:1205/181134.362805:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Error) eglQueryDeviceAttribEXT: Bad attribute.
+[11845:156127:1205/181134.362943:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156205:1205/181134.363122:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156127:1205/181134.709234:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Error) eglQueryDeviceAttribEXT: Bad attribute.
+[11845:156127:1205/181134.709359:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156205:1205/181134.709498:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11839:156105:1205/181136.028396:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: PHONE_REGISTRATION_ERROR
+[11839:156105:1205/181136.028924:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: PHONE_REGISTRATION_ERROR
+[11839:156105:1205/181136.029973:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: PHONE_REGISTRATION_ERROR
+[11929:157368:1205/181139.137404:VERBOSE1:chrome/updater/event_history.cc:175] Failed to set permissions on /Library/Application Support/Google/GoogleUpdater/updater_history.jsonl: Operation not permitted (1)
+[11929:157368:1205/181139.140807:VERBOSE1:chrome/updater/updater.cc:374] Version: 150.0.7863.0, opt, x86_64, command line: /Library/Application Support/Google/GoogleUpdater/150.0.7863.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake-all --system --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[11929:157368:1205/181139.141187:VERBOSE1:chrome/updater/updater.cc:377] OS version: 12.7.6, arch: x86_64, System uptime (seconds): 13161, parent pid: 11839
+[11929:157368:1205/181139.151627:VERBOSE1:chrome/updater/updater.cc:382] Available disk space in install directory (/Library/Application Support/Google/GoogleUpdater): 66883334144B (62.290GiB) / 250790436864B (233.567GiB)
+[11929:157368:1205/181139.152021:VERBOSE1:chrome/updater/updater.cc:386] Available disk space in temporary directory (/var/folders/75/pdy1jbmn4q76m8hk5l9qd9kw0000gp/T/): 66883334144B (62.290GiB) / 250790436864B (233.567GiB)
+[11929:157368:1205/181139.152748:VERBOSE1:chrome/updater/event_history.cc:238] Failed to write history event: logging not initialized
+[11934:157375:1205/181139.176519:VERBOSE1:chrome/updater/event_history.cc:175] Failed to set permissions on /Library/Application Support/Google/GoogleUpdater/updater_history.jsonl: Operation not permitted (1)
+[11934:157375:1205/181139.179674:VERBOSE1:chrome/updater/updater.cc:374] Version: 150.0.7863.0, opt, x86_64, command line: /Library/Application Support/Google/GoogleUpdater/150.0.7863.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --crash-handler --system --database=/Library/Application Support/Google/GoogleUpdater/150.0.7863.0/Crashpad --url=https://clients2.google.com/cr/report --annotation=prod=Update4 --annotation=ver=150.0.7863.0 --handshake-fd=4 --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[11934:157375:1205/181139.179863:VERBOSE1:chrome/updater/updater.cc:377] OS version: 12.7.6, arch: x86_64, System uptime (seconds): 13161, parent pid: 1
+[11934:157375:1205/181139.187082:VERBOSE1:chrome/updater/updater.cc:382] Available disk space in install directory (/Library/Application Support/Google/GoogleUpdater): 66883334144B (62.290GiB) / 250790436864B (233.567GiB)
+[11934:157375:1205/181139.187175:VERBOSE1:chrome/updater/updater.cc:386] Available disk space in temporary directory (/var/folders/75/pdy1jbmn4q76m8hk5l9qd9kw0000gp/T/): 66883334144B (62.290GiB) / 250790436864B (233.567GiB)
+[11934:157375:1205/181139.187376:VERBOSE1:chrome/updater/event_history.cc:238] Failed to write history event: logging not initialized
+[11934:157375:1205/181139.188055:ERROR:third_party/crashpad/crashpad/client/crash_report_database_mac.mm:109] mkdir /Library/Application Support/Google/GoogleUpdater/150.0.7863.0/Crashpad/new: Permission denied (13)
+[11934:157375:1205/181139.188595:VERBOSE1:chrome/updater/event_history.cc:238] Failed to write history event: logging not initialized
+[11934:157375:1205/181139.188678:VERBOSE1:chrome/updater/updater.cc:419] UpdaterMain (--crash-handler) returned 1.
+[11929:157368:1205/181139.190157:ERROR:third_party/crashpad/crashpad/util/file/file_io.cc:103] ReadExactly: expected 8, observed 0
+[11929:157368:1205/181139.190519:VERBOSE1:chrome/updater/crash_reporter.cc:120] Failed to start handler.
+[11929:157368:1205/181139.190990:ERROR:third_party/crashpad/crashpad/client/crash_report_database_mac.mm:109] mkdir /Library/Application Support/Google/GoogleUpdater/150.0.7863.0/Crashpad/new: Permission denied (13)
+[11929:157368:1205/181139.191100:ERROR:chrome/updater/crash_client.cc:76] Failed to initialize Crashpad database.
+[11929:157368:1205/181139.191158:VERBOSE1:chrome/updater/updater.cc:99] Crash reporting is not available.
+[11929:157380:1205/181139.192686:VERBOSE1:chrome/updater/app/app_wakeall.cc:58] Launching `/Library/Application Support/Google/GoogleUpdater/150.0.7863.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake --system`
+[11935:157384:1205/181139.210868:VERBOSE1:chrome/updater/event_history.cc:175] Failed to set permissions on /Library/Application Support/Google/GoogleUpdater/updater_history.jsonl: Operation not permitted (1)
+[11935:157384:1205/181139.214034:VERBOSE1:chrome/updater/updater.cc:374] Version: 150.0.7863.0, opt, x86_64, command line: /Library/Application Support/Google/GoogleUpdater/150.0.7863.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake --system --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[11935:157384:1205/181139.214143:VERBOSE1:chrome/updater/updater.cc:377] OS version: 12.7.6, arch: x86_64, System uptime (seconds): 13161, parent pid: 11929
+[11935:157384:1205/181139.222967:VERBOSE1:chrome/updater/updater.cc:382] Available disk space in install directory (/Library/Application Support/Google/GoogleUpdater): 66883334144B (62.290GiB) / 250790436864B (233.567GiB)
+[11935:157384:1205/181139.223099:VERBOSE1:chrome/updater/updater.cc:386] Available disk space in temporary directory (/var/folders/75/pdy1jbmn4q76m8hk5l9qd9kw0000gp/T/): 66883334144B (62.290GiB) / 250790436864B (233.567GiB)
+[11935:157384:1205/181139.223389:VERBOSE1:chrome/updater/event_history.cc:238] Failed to write history event: logging not initialized
+[11937:157393:1205/181139.246913:VERBOSE1:chrome/updater/event_history.cc:175] Failed to set permissions on /Library/Application Support/Google/GoogleUpdater/updater_history.jsonl: Operation not permitted (1)
+[11937:157393:1205/181139.251358:VERBOSE1:chrome/updater/updater.cc:374] Version: 150.0.7863.0, opt, x86_64, command line: /Library/Application Support/Google/GoogleUpdater/150.0.7863.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --crash-handler --system --database=/Library/Application Support/Google/GoogleUpdater/150.0.7863.0/Crashpad --url=https://clients2.google.com/cr/report --annotation=prod=Update4 --annotation=ver=150.0.7863.0 --handshake-fd=4 --enable-logging --vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2
+[11937:157393:1205/181139.251501:VERBOSE1:chrome/updater/updater.cc:377] OS version: 12.7.6, arch: x86_64, System uptime (seconds): 13162, parent pid: 1
+[11937:157393:1205/181139.264341:VERBOSE1:chrome/updater/updater.cc:382] Available disk space in install directory (/Library/Application Support/Google/GoogleUpdater): 66883178496B (62.290GiB) / 250790436864B (233.567GiB)
+[11937:157393:1205/181139.264451:VERBOSE1:chrome/updater/updater.cc:386] Available disk space in temporary directory (/var/folders/75/pdy1jbmn4q76m8hk5l9qd9kw0000gp/T/): 66883178496B (62.290GiB) / 250790436864B (233.567GiB)
+[11937:157393:1205/181139.264868:VERBOSE1:chrome/updater/event_history.cc:238] Failed to write history event: logging not initialized
+[11937:157393:1205/181139.265623:ERROR:third_party/crashpad/crashpad/client/crash_report_database_mac.mm:109] mkdir /Library/Application Support/Google/GoogleUpdater/150.0.7863.0/Crashpad/new: Permission denied (13)
+[11937:157393:1205/181139.266268:VERBOSE1:chrome/updater/event_history.cc:238] Failed to write history event: logging not initialized
+[11937:157393:1205/181139.266406:VERBOSE1:chrome/updater/updater.cc:419] UpdaterMain (--crash-handler) returned 1.
+[11935:157384:1205/181139.268621:ERROR:third_party/crashpad/crashpad/util/file/file_io.cc:103] ReadExactly: expected 8, observed 0
+[11935:157384:1205/181139.268955:VERBOSE1:chrome/updater/crash_reporter.cc:120] Failed to start handler.
+[11935:157384:1205/181139.269447:ERROR:third_party/crashpad/crashpad/client/crash_report_database_mac.mm:109] mkdir /Library/Application Support/Google/GoogleUpdater/150.0.7863.0/Crashpad/new: Permission denied (13)
+[11935:157384:1205/181139.269605:ERROR:chrome/updater/crash_client.cc:76] Failed to initialize Crashpad database.
+[11935:157384:1205/181139.269744:VERBOSE1:chrome/updater/updater.cc:99] Crash reporting is not available.
+[11935:157384:1205/181139.272323:VERBOSE1:chrome/updater/ipc/update_service_internal_proxy_mojo.cc:61] Run
+[11845:156127:1205/181150.186739:ERROR:ui/gl/egl_util.cc:92] EGL Driver message (Error) eglQueryDeviceAttribEXT: Bad attribute.
+[11845:156127:1205/181150.187054:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11845:156205:1205/181150.187191:ERROR:ui/display/mac/cv_display_link_mac.mm:194] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[11935:157384:1205/181153.994070:VERBOSE1:chrome/updater/app/app.cc:52] Shutdown: 0
+[11935:157384:1205/181153.996797:VERBOSE1:chrome/updater/event_history.cc:238] Failed to write history event: logging not initialized
+[11935:157384:1205/181153.996976:VERBOSE1:chrome/updater/updater.cc:419] UpdaterMain (--wake) returned 0.
+[11929:157380:1205/181154.031414:VERBOSE1:chrome/updater/app/app_wakeall.cc:68] `/Library/Application Support/Google/GoogleUpdater/150.0.7863.0/GoogleUpdater.app/Contents/MacOS/GoogleUpdater --wake --system` exited 0
+[11929:157368:1205/181154.032314:VERBOSE1:chrome/updater/app/app.cc:52] Shutdown: 0
+[11929:157368:1205/181154.034523:VERBOSE1:chrome/updater/event_history.cc:238] Failed to write history event: logging not initialized
+[11929:157368:1205/181154.034690:VERBOSE1:chrome/updater/updater.cc:419] UpdaterMain (--wake-all) returned 0.
+[11839:156105:1205/181204.654728:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Created TensorFlow Lite XNNPACK delegate for CPU.
+2026-12-05 18:12:12.069 Google Chrome[11839:158290] NSSpellServer dataFromCheckingString timed out, index is 1
+2026-12-05 18:12:12.321 Google Chrome[11839:158290] NSSpellServer dataFromCheckingString succeeded, index is 0
+[11839:156105:1205/181248.703230:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT

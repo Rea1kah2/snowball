@@ -461,6 +461,22 @@ button:focus-visible, input:focus-visible, textarea:focus-visible {
   gap: 8px;
 }
 
+.note-meta-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.note-edit-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
 .note-tag {
   display: inline-flex;
   align-items: center;
@@ -516,6 +532,52 @@ button:focus-visible, input:focus-visible, textarea:focus-visible {
   background: var(--surface);
   color: var(--text);
   font-weight: 600;
+}
+
+/* Search */
+.search-row {
+  margin-bottom: 12px;
+}
+
+.search-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px 10px 36px;
+  border: 1px solid var(--control);
+  border-radius: var(--r-ctrl);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 16px;
+}
+
+.search-input::placeholder {
+  color: var(--faint);
+}
+
+.search-clear-btn {
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 0 10px;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--accent);
+  cursor: pointer;
 }
 
 /* Calendar */
@@ -985,10 +1047,24 @@ button:focus-visible, input:focus-visible, textarea:focus-visible {
   background: var(--raised);
 }
 
+.picker-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
 .picker-title {
   font-size: 14px;
   font-weight: 600;
   color: var(--text);
+}
+
+.picker-sub {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent);
+  flex-shrink: 0;
 }
 
 .picker-prompt {

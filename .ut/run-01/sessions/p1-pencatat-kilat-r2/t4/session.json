@@ -1,0 +1,129 @@
+{
+  "pid": 9464,
+  "port": 52988,
+  "targetId": "927B735472B693D92B51D7D17529A160",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mobile": true,
+  "startUrl": "http://localhost:5173",
+  "url": "http://localhost:5173/",
+  "step": 4,
+  "lastSnap": {
+    "step": 3,
+    "url": "http://localhost:5173/",
+    "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p1-pencatat-kilat-r2/t4/steps/003.jpg",
+    "dom_hash": "c23d775b4bfa",
+    "elements": [
+      {
+        "ref": "e1",
+        "tag": "button",
+        "role": "button",
+        "label": "Pengaturan",
+        "bbox": {
+          "x": 330,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e2",
+        "tag": "button",
+        "role": "button",
+        "label": "1% lebih baik 20:15 Mulai kebiasaan taruh HP di luar kamar tidur 30 menit sebelum tidur bi",
+        "bbox": {
+          "x": 17,
+          "y": 38,
+          "w": 356,
+          "h": 99
+        }
+      },
+      {
+        "ref": "e3",
+        "tag": "button",
+        "role": "button",
+        "label": "Kebaikan 17:45 Masakin sup hangat buat tetangga sebelah yang lagi flu dan nitip buah di de",
+        "bbox": {
+          "x": 17,
+          "y": 182,
+          "w": 356,
+          "h": 99
+        }
+      },
+      {
+        "ref": "e4",
+        "tag": "button",
+        "role": "button",
+        "label": "Belajar 20:30 Obrolan bareng Raka soal buku The Psychology of Money: menabung tanpa tujuan",
+        "bbox": {
+          "x": 17,
+          "y": 325,
+          "w": 356,
+          "h": 143
+        }
+      },
+      {
+        "ref": "e5",
+        "tag": "button",
+        "role": "button",
+        "label": "Circle of Competence 11:15 Nolak ikut patungan bisnis kuliner dari grup alumni karena bene",
+        "bbox": {
+          "x": 17,
+          "y": 469,
+          "w": 356,
+          "h": 142
+        }
+      },
+      {
+        "ref": "e6",
+        "tag": "button",
+        "role": "button",
+        "label": "1% lebih baik 18:50 Berhasil menahan diri gak langsung balas pesan kerjaan bernada kesal, ",
+        "bbox": {
+          "x": 17,
+          "y": 656,
+          "w": 356,
+          "h": 121
+        }
+      },
+      {
+        "ref": "e7",
+        "tag": "button",
+        "role": "button",
+        "label": "Hari ini",
+        "bbox": {
+          "x": 0,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      },
+      {
+        "ref": "e8",
+        "tag": "button",
+        "role": "button",
+        "label": "Jejak",
+        "bbox": {
+          "x": 130,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      },
+      {
+        "ref": "e9",
+        "tag": "button",
+        "role": "button",
+        "label": "Prinsip",
+        "bbox": {
+          "x": 260,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      }
+    ]
+  }
+}

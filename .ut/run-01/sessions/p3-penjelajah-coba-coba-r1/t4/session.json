@@ -1,0 +1,501 @@
+{
+  "pid": 6914,
+  "port": 51714,
+  "targetId": "51E67A73EB01A42A9259E1CCBC975F8A",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mobile": true,
+  "startUrl": "http://localhost:5173",
+  "url": "http://localhost:5173/",
+  "step": 5,
+  "lastSnap": {
+    "step": 4,
+    "url": "http://localhost:5173/",
+    "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p3-penjelajah-coba-coba-r1/t4/steps/004.jpg",
+    "dom_hash": "66836e463a54",
+    "elements": [
+      {
+        "ref": "e1",
+        "tag": "button",
+        "role": "button",
+        "label": "Pengaturan",
+        "bbox": {
+          "x": 330,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e2",
+        "tag": "button",
+        "role": "tab",
+        "label": "Timeline",
+        "bbox": {
+          "x": 20,
+          "y": 87,
+          "w": 173,
+          "h": 40
+        }
+      },
+      {
+        "ref": "e3",
+        "tag": "button",
+        "role": "tab",
+        "label": "Mingguan",
+        "bbox": {
+          "x": 197,
+          "y": 87,
+          "w": 173,
+          "h": 40
+        }
+      },
+      {
+        "ref": "e4",
+        "tag": "button",
+        "role": "button",
+        "label": "Bulan sebelumnya",
+        "bbox": {
+          "x": 29,
+          "y": 160,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e5",
+        "tag": "button",
+        "role": "button",
+        "label": "Bulan berikutnya",
+        "bbox": {
+          "x": 317,
+          "y": 160,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e6",
+        "tag": "button",
+        "role": "button",
+        "label": "1 November 2026",
+        "bbox": {
+          "x": 317,
+          "y": 237,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e7",
+        "tag": "button",
+        "role": "button",
+        "label": "2 November 2026",
+        "bbox": {
+          "x": 29,
+          "y": 285,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e8",
+        "tag": "button",
+        "role": "button",
+        "label": "3 November 2026",
+        "bbox": {
+          "x": 77,
+          "y": 285,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e9",
+        "tag": "button",
+        "role": "button",
+        "label": "4 November 2026",
+        "bbox": {
+          "x": 125,
+          "y": 285,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e10",
+        "tag": "button",
+        "role": "button",
+        "label": "5 November 2026",
+        "bbox": {
+          "x": 173,
+          "y": 285,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e11",
+        "tag": "button",
+        "role": "button",
+        "label": "6 November 2026",
+        "bbox": {
+          "x": 221,
+          "y": 285,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e12",
+        "tag": "button",
+        "role": "button",
+        "label": "7 November 2026",
+        "bbox": {
+          "x": 269,
+          "y": 285,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e13",
+        "tag": "button",
+        "role": "button",
+        "label": "8 November 2026",
+        "bbox": {
+          "x": 317,
+          "y": 285,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e14",
+        "tag": "button",
+        "role": "button",
+        "label": "9 November 2026",
+        "bbox": {
+          "x": 29,
+          "y": 333,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e15",
+        "tag": "button",
+        "role": "button",
+        "label": "10 November 2026",
+        "bbox": {
+          "x": 77,
+          "y": 333,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e16",
+        "tag": "button",
+        "role": "button",
+        "label": "11 November 2026",
+        "bbox": {
+          "x": 125,
+          "y": 333,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e17",
+        "tag": "button",
+        "role": "button",
+        "label": "12 November 2026",
+        "bbox": {
+          "x": 173,
+          "y": 333,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e18",
+        "tag": "button",
+        "role": "button",
+        "label": "13 November 2026",
+        "bbox": {
+          "x": 221,
+          "y": 333,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e19",
+        "tag": "button",
+        "role": "button",
+        "label": "14 November 2026",
+        "bbox": {
+          "x": 269,
+          "y": 333,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e20",
+        "tag": "button",
+        "role": "button",
+        "label": "15 November 2026",
+        "bbox": {
+          "x": 317,
+          "y": 333,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e21",
+        "tag": "button",
+        "role": "button",
+        "label": "16 November 2026",
+        "bbox": {
+          "x": 29,
+          "y": 381,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e22",
+        "tag": "button",
+        "role": "button",
+        "label": "17 November 2026",
+        "bbox": {
+          "x": 77,
+          "y": 381,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e23",
+        "tag": "button",
+        "role": "button",
+        "label": "18 November 2026",
+        "bbox": {
+          "x": 125,
+          "y": 381,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e24",
+        "tag": "button",
+        "role": "button",
+        "label": "19 November 2026",
+        "bbox": {
+          "x": 173,
+          "y": 381,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e25",
+        "tag": "button",
+        "role": "button",
+        "label": "20 November 2026",
+        "bbox": {
+          "x": 221,
+          "y": 381,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e26",
+        "tag": "button",
+        "role": "button",
+        "label": "21 November 2026",
+        "bbox": {
+          "x": 269,
+          "y": 381,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e27",
+        "tag": "button",
+        "role": "button",
+        "label": "22 November 2026",
+        "bbox": {
+          "x": 317,
+          "y": 381,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e28",
+        "tag": "button",
+        "role": "button",
+        "label": "23 November 2026, ada catatan",
+        "bbox": {
+          "x": 29,
+          "y": 429,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e29",
+        "tag": "button",
+        "role": "button",
+        "label": "24 November 2026, ada catatan",
+        "bbox": {
+          "x": 77,
+          "y": 429,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e30",
+        "tag": "button",
+        "role": "button",
+        "label": "25 November 2026",
+        "bbox": {
+          "x": 125,
+          "y": 429,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e31",
+        "tag": "button",
+        "role": "button",
+        "label": "26 November 2026, ada catatan",
+        "bbox": {
+          "x": 173,
+          "y": 429,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e32",
+        "tag": "button",
+        "role": "button",
+        "label": "27 November 2026",
+        "bbox": {
+          "x": 221,
+          "y": 429,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e33",
+        "tag": "button",
+        "role": "button",
+        "label": "28 November 2026",
+        "bbox": {
+          "x": 269,
+          "y": 429,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e34",
+        "tag": "button",
+        "role": "button",
+        "label": "29 November 2026, ada catatan",
+        "bbox": {
+          "x": 317,
+          "y": 429,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e35",
+        "tag": "button",
+        "role": "button",
+        "label": "30 November 2026",
+        "bbox": {
+          "x": 29,
+          "y": 477,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e36",
+        "tag": "button",
+        "role": "button",
+        "label": "Tampilkan semua",
+        "bbox": {
+          "x": 234,
+          "y": 561,
+          "w": 125,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e37",
+        "tag": "button",
+        "role": "button",
+        "label": "Belajar 20:30 Obrolan bareng Raka soal buku The Psychology of Money: menabung tanpa tujuan",
+        "bbox": {
+          "x": 17,
+          "y": 660,
+          "w": 356,
+          "h": 143
+        }
+      },
+      {
+        "ref": "e38",
+        "tag": "button",
+        "role": "button",
+        "label": "Hari ini",
+        "bbox": {
+          "x": 0,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      },
+      {
+        "ref": "e39",
+        "tag": "button",
+        "role": "button",
+        "label": "Jejak",
+        "bbox": {
+          "x": 130,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      },
+      {
+        "ref": "e40",
+        "tag": "button",
+        "role": "button",
+        "label": "Prinsip",
+        "bbox": {
+          "x": 260,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      }
+    ]
+  }
+}

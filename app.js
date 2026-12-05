@@ -3,6 +3,7 @@ import {
   addNote,
   deleteNote,
   emptyDoc,
+  filterNotes,
   getReview,
   isoWeekKey,
   localDateKey,
@@ -63,6 +64,7 @@ const state = {
   calYear: new Date().getFullYear(),
   calMonth: new Date().getMonth(),
   selectedDate: null,
+  searchQuery: '',
   weekKey: isoWeekKey(new Date()),
   activeSheet: null,
   editingNote: null,
@@ -325,11 +327,20 @@ function buildNoteElement(note) {
     tag.textContent = TYPE_META[note.type]?.label || note.type;
   }
 
+  const metaRight = document.createElement('span');
+  metaRight.className = 'note-meta-right';
+
   const time = document.createElement('span');
   time.className = 'note-time num';
   time.textContent = formatTime(note.createdAt || note.updatedAt);
 
-  meta.append(tag, time);
+  const editHint = document.createElement('span');
+  editHint.className = 'note-edit-hint';
+  editHint.innerHTML =
+    '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg><span>Edit</span>';
+
+  metaRight.append(time, editHint);
+  meta.append(tag, metaRight);
 
   const body = document.createElement('p');
   body.className = 'note-text';
@@ -407,8 +418,15 @@ function renderTimeline() {
 
   $('#cal-month-summary').textContent = `${activeInMonth} hari aktif bulan ini`;
 
+  const query = state.searchQuery.trim();
+  const isSearching = query.length > 0;
+  $('#calendar-panel').hidden = isSearching;
+  $('#timeline-search-clear').hidden = !isSearching;
+
   const filterBar = $('#cal-filter-bar');
-  if (state.selectedDate) {
+  if (isSearching) {
+    filterBar.hidden = true;
+  } else if (state.selectedDate) {
     filterBar.hidden = false;
     $('#cal-filter-label').textContent = `Menampilkan ${formatDateFull(state.selectedDate)}`;
   } else {
@@ -418,8 +436,21 @@ function renderTimeline() {
   const list = $('#timeline-list');
   list.innerHTML = '';
 
-  const grouped = notesByDate(state.doc);
-  const dates = state.selectedDate
+  const matched = isSearching
+    ? filterNotes(state.doc, query, (n) => {
+        const typeLabel = TYPE_META[n.type]?.label || '';
+        const p = n.principleId ? getPrinciple(n.principleId) : null;
+        return `${typeLabel} ${p ? `${p.title} ${p.shortLabel}` : ''}`;
+      })
+    : visibleNotes(state.doc);
+
+  const grouped = new Map();
+  for (const n of matched) {
+    if (!grouped.has(n.date)) grouped.set(n.date, []);
+    grouped.get(n.date).push(n);
+  }
+
+  const dates = !isSearching && state.selectedDate
     ? grouped.has(state.selectedDate)
       ? [state.selectedDate]
       : []
@@ -428,10 +459,15 @@ function renderTimeline() {
   if (dates.length === 0) {
     const emptyPanel = document.createElement('div');
     emptyPanel.className = 'panel';
-    const msg = state.selectedDate
+    const msg = isSearching
+      ? `Tidak ada catatan yang cocok dengan "${query}".`
+      : state.selectedDate
       ? 'Belum ada catatan di tanggal ini.'
       : 'Belum ada catatan tersimpan. Mulai dari tab Hari ini.';
-    emptyPanel.innerHTML = `<p class="empty-state">${msg}</p>`;
+    const p = document.createElement('p');
+    p.className = 'empty-state';
+    p.textContent = msg;
+    emptyPanel.appendChild(p);
     list.appendChild(emptyPanel);
     return;
   }
@@ -592,13 +628,19 @@ function openDeeperPicker() {
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'picker-item';
+      const head = document.createElement('span');
+      head.className = 'picker-head';
       const title = document.createElement('span');
       title.className = 'picker-title';
       title.textContent = p.title;
+      const sub = document.createElement('span');
+      sub.className = 'picker-sub';
+      sub.textContent = p.shortLabel;
+      head.append(title, sub);
       const prompt = document.createElement('span');
       prompt.className = 'picker-prompt';
       prompt.textContent = p.prompt;
-      btn.append(title, prompt);
+      btn.append(head, prompt);
       btn.addEventListener('click', () => openComposeSheet('deeper', p.id));
       list.appendChild(btn);
     }
@@ -725,6 +767,17 @@ function bindEvents() {
   });
   $('#cal-filter-clear').addEventListener('click', () => {
     state.selectedDate = null;
+    renderTimeline();
+  });
+
+  // Timeline search
+  $('#timeline-search').addEventListener('input', (e) => {
+    state.searchQuery = e.target.value;
+    renderTimeline();
+  });
+  $('#timeline-search-clear').addEventListener('click', () => {
+    state.searchQuery = '';
+    $('#timeline-search').value = '';
     renderTimeline();
   });
 

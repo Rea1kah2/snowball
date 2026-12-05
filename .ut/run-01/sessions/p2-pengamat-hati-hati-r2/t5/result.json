@@ -1,0 +1,9 @@
+{
+  "persona": "p2-pengamat-hati-hati",
+  "run": 2,
+  "task_id": "t5",
+  "check": {
+    "pass": false,
+    "raw": false
+  }
+}

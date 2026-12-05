@@ -1,0 +1,75 @@
+[
+  {
+    "id": "t1",
+    "title": "Mencatat hal baru yang dipelajari hari ini",
+    "situation": "Kamu baru pertama kali membuka aplikasi jurnal ini di HP-mu. Tadi sore kamu baru selesai membaca artikel pendek dan jadi paham bahwa tidur kurang dari enam jam bikin fokus kerja turun drastis keesokan harinya. Kamu ingin langsung mendokumentasikan wawasan baru tersebut supaya tidak lupa.",
+    "start_url": "http://localhost:5173",
+    "setup_script": null,
+    "step_budget": 10,
+    "ideal_path": [
+      "Di tab Hari ini, ketuk baris prompt 'Belajar apa hari ini?' untuk membuka sheet penulisan (#sheet-note).",
+      "Ketik isi wawasan tentang dampak kurang tidur terhadap fokus kerja di kolom teks (#input-note-text).",
+      "Ketuk tombol 'Simpan' hingga sheet tertutup, toast konfirmasi muncul, dan entri baru tampil di daftar Catatan hari ini."
+    ],
+    "success_check": "(() => { try { const raw = localStorage.getItem('snowball:v1'); if (raw === null) return false; const doc = JSON.parse(raw); const sheet = document.getElementById('sheet-note'); const sheetClosed = sheet === null || sheet.hidden === true; const notes = Array.isArray(doc.notes) ? doc.notes.filter(n => n && n.deleted !== true) : []; return sheetClosed && notes.some(n => n.type === 'learned' && typeof n.text === 'string' && n.text.trim().length >= 5); } catch (e) { return false; } })()"
+  },
+  {
+    "id": "t2",
+    "title": "Menyimpan satu kebaikan yang dilakukan hari ini",
+    "situation": "Tadi saat makan siang di kantin, kamu sempat mentraktir kopi rekan kerja baru yang kelihatan lagi kewalahan lalu meluangkan waktu mendengarkan ceritanya sebentar. Momen kecil itu terasa hangat, dan kamu ingin mendokumentasikan hal baik yang baru kamu lakukan itu di aplikasi ini sampai benar-benar terekam.",
+    "start_url": "http://localhost:5173",
+    "setup_script": null,
+    "step_budget": 10,
+    "ideal_path": [
+      "Di tab Hari ini, ketuk baris prompt 'Udah berbuat baik apa?' untuk membuka sheet penulisan (#sheet-note).",
+      "Ketik cerita singkat tentang mentraktir kopi dan mendengarkan rekan kerja baru di kolom teks (#input-note-text).",
+      "Ketuk tombol 'Simpan' hingga sheet tertutup, toast konfirmasi muncul, dan item bertag 'Kebaikan' muncul di daftar Catatan hari ini."
+    ],
+    "success_check": "(() => { try { const raw = localStorage.getItem('snowball:v1'); if (raw === null) return false; const doc = JSON.parse(raw); const sheet = document.getElementById('sheet-note'); const sheetClosed = sheet === null || sheet.hidden === true; const notes = Array.isArray(doc.notes) ? doc.notes.filter(n => n && n.deleted !== true) : []; return sheetClosed && notes.some(n => n.type === 'good' && typeof n.text === 'string' && n.text.trim().length >= 5); } catch (e) { return false; } })()"
+  },
+  {
+    "id": "t3",
+    "title": "Merefleksikan keputusan berisiko dengan refleksi prinsip",
+    "situation": "Tadi siang kamu baru saja mengambil keputusan yang cukup berisiko: kamu menerima tawaran proyek sampingan dengan tenggat mepet, tapi sebelumnya kamu sudah membatasi lingkup kerja dan memastikan tabungan darurat serta jam tidurmu tetap aman kalau rencananya meleset. Malam ini kamu ingin menuliskan perenungan yang lebih dalam memakai salah satu panduan berpikir yang tersedia di aplikasi ini, bukan sekadar entri harian singkat.",
+    "start_url": "http://localhost:5173",
+    "setup_script": null,
+    "step_budget": 12,
+    "ideal_path": [
+      "Dari tab Hari ini, ketuk tombol 'Go deeper' untuk membuka pemilih prinsip (#sheet-deeper) — atau buka tab 'Prinsip', baca detail prinsip relevan, lalu ketuk 'Pakai buat refleksi'.",
+      "Pilih prinsip yang paling sesuai dengan keputusan berisiko tersebut (misalnya 'Risiko terukur' atau 'Never risk ruin').",
+      "Ketik perenungan mengenai batas aman keputusan proyek sampingan tersebut di kolom teks (#input-note-text).",
+      "Ketuk tombol 'Simpan' hingga sheet tertutup dan catatan bertipe 'deeper' dengan principleId terkait tersimpan dan muncul di daftar."
+    ],
+    "success_check": "(() => { try { const raw = localStorage.getItem('snowball:v1'); if (raw === null) return false; const doc = JSON.parse(raw); const sheet = document.getElementById('sheet-note'); const sheetClosed = sheet === null || sheet.hidden === true; const notes = Array.isArray(doc.notes) ? doc.notes.filter(n => n && n.deleted !== true) : []; return sheetClosed && notes.some(n => n.type === 'deeper' && Number.isInteger(n.principleId) && n.principleId >= 1 && n.principleId <= 6 && typeof n.text === 'string' && n.text.trim().length >= 5); } catch (e) { return false; } })()"
+  },
+  {
+    "id": "t4",
+    "title": "Mencari catatan dari minggu lalu",
+    "situation": "Kamu sudah rutin memakai aplikasi ini selama dua minggu terakhir. Tiba-tiba kamu teringat minggu lalu pernah menuliskan poin menarik dari obrolan bareng Raka soal buku keuangan, tapi kamu lupa kalimat lengkapnya. Coba telusuri arsip tulisanmu untuk menemukan kembali entri dari minggu lalu tersebut sampai isinya terbaca jelas di layar.",
+    "start_url": "http://localhost:5173",
+    "setup_script": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/setup-history.js",
+    "step_budget": 14,
+    "ideal_path": [
+      "Pindah dari tab Hari ini ke tab 'Jejak' di navigasi bawah.",
+      "Temukan catatan dari minggu lalu (Kamis, 26 Nov 2026 tentang obrolan bareng Raka / The Psychology of Money) lewat salah satu cara: menggulir daftar 'Timeline', mengetuk 'Bulan sebelumnya' di kalender lalu memilih tanggal 26 November, atau membuka sub-tab 'Mingguan' lalu mengetuk 'Minggu sebelumnya' dan menggulir ke daftar catatan.",
+      "Pastikan isi catatan 'seed_04' terbaca di viewport (atau dibuka pada sheet catatan)."
+    ],
+    "success_check": "(() => { try { const sheet = document.getElementById('sheet-note'); const inp = document.getElementById('input-note-text'); if (sheet && sheet.hidden === false && inp && inp.value.indexOf('Raka') !== -1) return true; const jejak = document.getElementById('tab-jejak'); if (jejak === null || jejak.hidden === true) return false; const items = Array.from(document.querySelectorAll('.note-item')).filter(el => el.dataset.noteId === 'seed_04'); return items.some(el => { if (el.closest('[hidden]') !== null) return false; const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0 && r.bottom > 64 && r.top < window.innerHeight - 64; }); } catch (e) { return false; } })()"
+  },
+  {
+    "id": "t5",
+    "title": "Memperbaiki salah ketik pada catatan sebelumnya",
+    "situation": "Kemarin kamu sempat menulis soal eksperimen bikin kopi pour-over di rumah, tapi baru sadar ada salah ketik kata \"sangta\" yang seharusnya \"sangat\". Cari kembali tulisan dari kemarin itu, perbaiki salah ketiknya, lalu pastikan hasil koreksinya benar-benar tercatat.",
+    "start_url": "http://localhost:5173",
+    "setup_script": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/setup-history.js",
+    "step_budget": 14,
+    "ideal_path": [
+      "Pindah dari tab Hari ini ke tab 'Jejak' untuk melihat tulisan hari sebelumnya.",
+      "Temukan catatan dari kemarin tentang eksperimen bikin kopi pour-over (seed_09) di Timeline atau Mingguan.",
+      "Ketuk kartu catatan tersebut untuk membuka sheet 'Edit catatan' (#sheet-note).",
+      "Perbaiki kata 'sangta' menjadi 'sangat' pada kolom teks (#input-note-text).",
+      "Ketuk tombol 'Simpan perubahan' hingga sheet tertutup dan teks yang diperbarui tersimpan di localStorage."
+    ],
+    "success_check": "(() => { try { const raw = localStorage.getItem('snowball:v1'); if (raw === null) return false; const doc = JSON.parse(raw); const sheet = document.getElementById('sheet-note'); const sheetClosed = sheet === null || sheet.hidden === true; const target = Array.isArray(doc.notes) ? doc.notes.find(n => n && n.id === 'seed_09') : null; if (target === null || target === undefined || target.deleted === true || typeof target.text !== 'string') return false; const lower = target.text.toLowerCase(); return sheetClosed && lower.indexOf('sangta') === -1 && lower.indexOf('sangat') !== -1 && lower.indexOf('kopi') !== -1; } catch (e) { return false; } })()"
+  }
+]

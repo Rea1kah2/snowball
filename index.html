@@ -119,7 +119,19 @@
         </div>
 
         <div id="jejak-timeline">
-          <div class="panel calendar-panel">
+          <div class="search-row">
+            <label for="timeline-search" class="sr-only">Cari catatan</label>
+            <div class="search-input-wrap">
+              <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input id="timeline-search" class="search-input" type="search" placeholder="Cari kata kunci atau topik..." autocomplete="off">
+              <button id="timeline-search-clear" class="search-clear-btn" type="button" aria-label="Hapus pencarian" hidden>Batal</button>
+            </div>
+          </div>
+
+          <div id="calendar-panel" class="panel calendar-panel">
             <div class="cal-header">
               <button id="cal-prev" class="icon-btn compact" type="button" aria-label="Bulan sebelumnya">
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>

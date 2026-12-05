@@ -1,0 +1,129 @@
+{
+  "pid": 5933,
+  "port": 51239,
+  "targetId": "FF98FE78BB5B4EB7FE72A567A22DE22B",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mobile": true,
+  "startUrl": "http://localhost:5173",
+  "url": "http://localhost:5173/",
+  "step": 7,
+  "lastSnap": {
+    "step": 6,
+    "url": "http://localhost:5173/",
+    "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p3-penjelajah-coba-coba-r1/t2/steps/006.jpg",
+    "dom_hash": "f3ff131af848",
+    "elements": [
+      {
+        "ref": "e1",
+        "tag": "button",
+        "role": "button",
+        "label": "Pengaturan",
+        "bbox": {
+          "x": 330,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e2",
+        "tag": "button",
+        "role": "button",
+        "label": "Belajar apa hari ini? Insight baru, bacaan, atau pelajaran kecil +",
+        "bbox": {
+          "x": 17,
+          "y": 311,
+          "w": 356,
+          "h": 72
+        }
+      },
+      {
+        "ref": "e3",
+        "tag": "button",
+        "role": "button",
+        "label": "Udah berbuat baik apa? Kebaikan kecil buat orang lain atau dirimu +",
+        "bbox": {
+          "x": 17,
+          "y": 382,
+          "w": 356,
+          "h": 72
+        }
+      },
+      {
+        "ref": "e4",
+        "tag": "button",
+        "role": "button",
+        "label": "1% lebih baik di mana? Satu peningkatan kecil dibanding kemarin +",
+        "bbox": {
+          "x": 17,
+          "y": 454,
+          "w": 356,
+          "h": 71
+        }
+      },
+      {
+        "ref": "e5",
+        "tag": "button",
+        "role": "button",
+        "label": "Go deeper Refleksi lewat 1 dari 6 prinsip Buffett",
+        "bbox": {
+          "x": 16,
+          "y": 536,
+          "w": 358,
+          "h": 69
+        }
+      },
+      {
+        "ref": "e6",
+        "tag": "button",
+        "role": "button",
+        "label": "Kebaikan 16:54 Traktir kopi rekan kerja baru di kantin pas makan siang dan dengerin cerita",
+        "bbox": {
+          "x": 17,
+          "y": 654,
+          "w": 356,
+          "h": 99
+        }
+      },
+      {
+        "ref": "e7",
+        "tag": "button",
+        "role": "button",
+        "label": "Hari ini",
+        "bbox": {
+          "x": 0,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      },
+      {
+        "ref": "e8",
+        "tag": "button",
+        "role": "button",
+        "label": "Jejak",
+        "bbox": {
+          "x": 130,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      },
+      {
+        "ref": "e9",
+        "tag": "button",
+        "role": "button",
+        "label": "Prinsip",
+        "bbox": {
+          "x": 260,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      }
+    ]
+  }
+}

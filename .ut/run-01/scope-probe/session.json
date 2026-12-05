@@ -1,0 +1,70 @@
+{
+  "pid": 4804,
+  "port": 50676,
+  "targetId": "30EF6EB1C93216AF0F0ADBDBCC7C5EE4",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mobile": true,
+  "startUrl": "http://localhost:5173",
+  "url": "http://localhost:5173/",
+  "step": 6,
+  "lastSnap": {
+    "step": 6,
+    "url": "http://localhost:5173/",
+    "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/scope-probe/steps/006.jpg",
+    "dom_hash": "40cb3d0964b1",
+    "elements": [
+      {
+        "ref": "e1",
+        "tag": "button",
+        "role": "button",
+        "label": "Tutup",
+        "bbox": {
+          "x": 330,
+          "y": 514,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e2",
+        "tag": "textarea",
+        "role": "textarea",
+        "label": "Isi catatan",
+        "bbox": {
+          "x": 16,
+          "y": 618,
+          "w": 358,
+          "h": 142
+        },
+        "value": ""
+      },
+      {
+        "ref": "e3",
+        "tag": "button",
+        "role": "button",
+        "label": "Batal",
+        "bbox": {
+          "x": 205,
+          "y": 780,
+          "w": 72,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e4",
+        "tag": "button",
+        "role": "button",
+        "label": "Simpan",
+        "bbox": {
+          "x": 285,
+          "y": 780,
+          "w": 89,
+          "h": 44
+        }
+      }
+    ]
+  }
+}

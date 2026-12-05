@@ -1,0 +1,9 @@
+{
+  "persona": "p1-pencatat-kilat",
+  "run": 2,
+  "task_id": "t5",
+  "check": {
+    "pass": true,
+    "raw": true
+  }
+}

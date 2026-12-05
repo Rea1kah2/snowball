@@ -1,0 +1,130 @@
+{
+  "pid": 12305,
+  "port": 54540,
+  "targetId": "D1A3496B9FBBDDE016D460B4518880AD",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mobile": true,
+  "startUrl": "http://localhost:5173",
+  "url": "http://localhost:5173/",
+  "step": 6,
+  "lastSnap": {
+    "step": 5,
+    "url": "http://localhost:5173/",
+    "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-02-retest/sessions/p1-pencatat-kilat-r1/t5/steps/005.jpg",
+    "dom_hash": "b886e317fc2c",
+    "elements": [
+      {
+        "ref": "e1",
+        "tag": "button",
+        "role": "button",
+        "label": "Pengaturan",
+        "bbox": {
+          "x": 330,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e2",
+        "tag": "button",
+        "role": "tab",
+        "label": "Timeline",
+        "bbox": {
+          "x": 20,
+          "y": 154,
+          "w": 173,
+          "h": 40
+        }
+      },
+      {
+        "ref": "e3",
+        "tag": "button",
+        "role": "tab",
+        "label": "Mingguan",
+        "bbox": {
+          "x": 197,
+          "y": 154,
+          "w": 173,
+          "h": 40
+        }
+      },
+      {
+        "ref": "e4",
+        "tag": "input",
+        "role": "input",
+        "label": "Cari catatan",
+        "bbox": {
+          "x": 16,
+          "y": 214,
+          "w": 297,
+          "h": 45
+        },
+        "value": "kopi"
+      },
+      {
+        "ref": "e5",
+        "tag": "button",
+        "role": "button",
+        "label": "Hapus pencarian",
+        "bbox": {
+          "x": 321,
+          "y": 215,
+          "w": 53,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e6",
+        "tag": "button",
+        "role": "button",
+        "label": "Belajar 19:40 Edit Eksperimen bikin kopi pour-over pakai rasio 1:15 di rumah, ternyata suh",
+        "bbox": {
+          "x": 17,
+          "y": 303,
+          "w": 356,
+          "h": 121
+        }
+      },
+      {
+        "ref": "e7",
+        "tag": "button",
+        "role": "button",
+        "label": "Hari ini",
+        "bbox": {
+          "x": 0,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      },
+      {
+        "ref": "e8",
+        "tag": "button",
+        "role": "button",
+        "label": "Jejak",
+        "bbox": {
+          "x": 130,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      },
+      {
+        "ref": "e9",
+        "tag": "button",
+        "role": "button",
+        "label": "Prinsip",
+        "bbox": {
+          "x": 260,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "pid": 7350,
+  "port": 51880,
+  "targetId": "7713C318A37CB6F33F9B66D83304B6FC",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mobile": true,
+  "startUrl": "http://localhost:5173",
+  "url": "http://localhost:5173/",
+  "step": 7,
+  "lastSnap": {
+    "step": 6,
+    "url": "http://localhost:5173/",
+    "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p2-pengamat-hati-hati-r1/t5/steps/006.jpg",
+    "dom_hash": "60914a522ada",
+    "elements": [
+      {
+        "ref": "e1",
+        "tag": "button",
+        "role": "button",
+        "label": "Pengaturan",
+        "bbox": {
+          "x": 330,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e2",
+        "tag": "button",
+        "role": "button",
+        "label": "Simpan refleksi",
+        "bbox": {
+          "x": 215,
+          "y": 106,
+          "w": 142,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e3",
+        "tag": "button",
+        "role": "button",
+        "label": "1% lebih baik 5 Des Pagi ini sempat jalan kaki 20 menit sebelum buka laptop, badan terasa ",
+        "bbox": {
+          "x": 17,
+          "y": 217,
+          "w": 356,
+          "h": 100
+        }
+      },
+      {
+        "ref": "e4",
+        "tag": "button",
+        "role": "button",
+        "label": "Belajar 4 Des Eksperimen bikin kopi pour-over pakai rasio 1:15 di rumah, ternyata suhu air",
+        "bbox": {
+          "x": 17,
+          "y": 317,
+          "w": 356,
+          "h": 122
+        }
+      },
+      {
+        "ref": "e5",
+        "tag": "button",
+        "role": "button",
+        "label": "Kebaikan 3 Des Bantu ibu beresin file foto lama di HP-nya dan pindahin ke album rapi biar ",
+        "bbox": {
+          "x": 17,
+          "y": 438,
+          "w": 356,
+          "h": 100
+        }
+      },
+      {
+        "ref": "e6",
+        "tag": "button",
+        "role": "button",
+        "label": "One-foot hurdles 2 Des Daripada maksain rombak seluruh slide presentasi semalaman, aku fok",
+        "bbox": {
+          "x": 17,
+          "y": 538,
+          "w": 356,
+          "h": 122
+        }
+      },
+      {
+        "ref": "e7",
+        "tag": "button",
+        "role": "button",
+        "label": "1% lebih baik 1 Des Mulai kebiasaan taruh HP di luar kamar tidur 30 menit sebelum tidur bi",
+        "bbox": {
+          "x": 17,
+          "y": 660,
+          "w": 356,
+          "h": 99
+        }
+      },
+      {
+        "ref": "e8",
+        "tag": "button",
+        "role": "button",
+        "label": "Hari ini",
+        "bbox": {
+          "x": 0,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      },
+      {
+        "ref": "e9",
+        "tag": "button",
+        "role": "button",
+        "label": "Jejak",
+        "bbox": {
+          "x": 130,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      },
+      {
+        "ref": "e10",
+        "tag": "button",
+        "role": "button",
+        "label": "Prinsip",
+        "bbox": {
+          "x": 260,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      }
+    ]
+  }
+}

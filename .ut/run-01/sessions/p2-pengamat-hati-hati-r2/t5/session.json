@@ -1,0 +1,513 @@
+{
+  "pid": 10022,
+  "port": 53266,
+  "targetId": "02020BA73B04EA6CB779FAF1F5DAD486",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mobile": true,
+  "startUrl": "http://localhost:5173",
+  "url": "http://localhost:5173/",
+  "step": 5,
+  "lastSnap": {
+    "step": 4,
+    "url": "http://localhost:5173/",
+    "screenshot": "/Users/admin/Documents/ios-developer/ios-app/one-pecent/.ut/run-01/sessions/p2-pengamat-hati-hati-r2/t5/steps/004.jpg",
+    "dom_hash": "f863a8eafaad",
+    "elements": [
+      {
+        "ref": "e1",
+        "tag": "button",
+        "role": "button",
+        "label": "Pengaturan",
+        "bbox": {
+          "x": 330,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e2",
+        "tag": "button",
+        "role": "tab",
+        "label": "Timeline",
+        "bbox": {
+          "x": 20,
+          "y": 154,
+          "w": 173,
+          "h": 40
+        }
+      },
+      {
+        "ref": "e3",
+        "tag": "button",
+        "role": "tab",
+        "label": "Mingguan",
+        "bbox": {
+          "x": 197,
+          "y": 154,
+          "w": 173,
+          "h": 40
+        }
+      },
+      {
+        "ref": "e4",
+        "tag": "button",
+        "role": "button",
+        "label": "Bulan sebelumnya",
+        "bbox": {
+          "x": 29,
+          "y": 227,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e5",
+        "tag": "button",
+        "role": "button",
+        "label": "Bulan berikutnya",
+        "bbox": {
+          "x": 317,
+          "y": 227,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e6",
+        "tag": "button",
+        "role": "button",
+        "label": "1 Desember 2026, ada catatan",
+        "bbox": {
+          "x": 77,
+          "y": 304,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e7",
+        "tag": "button",
+        "role": "button",
+        "label": "2 Desember 2026, ada catatan",
+        "bbox": {
+          "x": 125,
+          "y": 304,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e8",
+        "tag": "button",
+        "role": "button",
+        "label": "3 Desember 2026, ada catatan",
+        "bbox": {
+          "x": 173,
+          "y": 304,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e9",
+        "tag": "button",
+        "role": "button",
+        "label": "4 Desember 2026, ada catatan",
+        "bbox": {
+          "x": 221,
+          "y": 304,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e10",
+        "tag": "button",
+        "role": "button",
+        "label": "5 Desember 2026, ada catatan",
+        "bbox": {
+          "x": 269,
+          "y": 304,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e11",
+        "tag": "button",
+        "role": "button",
+        "label": "6 Desember 2026",
+        "bbox": {
+          "x": 317,
+          "y": 304,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e12",
+        "tag": "button",
+        "role": "button",
+        "label": "7 Desember 2026",
+        "bbox": {
+          "x": 29,
+          "y": 352,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e13",
+        "tag": "button",
+        "role": "button",
+        "label": "8 Desember 2026",
+        "bbox": {
+          "x": 77,
+          "y": 352,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e14",
+        "tag": "button",
+        "role": "button",
+        "label": "9 Desember 2026",
+        "bbox": {
+          "x": 125,
+          "y": 352,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e15",
+        "tag": "button",
+        "role": "button",
+        "label": "10 Desember 2026",
+        "bbox": {
+          "x": 173,
+          "y": 352,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e16",
+        "tag": "button",
+        "role": "button",
+        "label": "11 Desember 2026",
+        "bbox": {
+          "x": 221,
+          "y": 352,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e17",
+        "tag": "button",
+        "role": "button",
+        "label": "12 Desember 2026",
+        "bbox": {
+          "x": 269,
+          "y": 352,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e18",
+        "tag": "button",
+        "role": "button",
+        "label": "13 Desember 2026",
+        "bbox": {
+          "x": 317,
+          "y": 352,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e19",
+        "tag": "button",
+        "role": "button",
+        "label": "14 Desember 2026",
+        "bbox": {
+          "x": 29,
+          "y": 400,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e20",
+        "tag": "button",
+        "role": "button",
+        "label": "15 Desember 2026",
+        "bbox": {
+          "x": 77,
+          "y": 400,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e21",
+        "tag": "button",
+        "role": "button",
+        "label": "16 Desember 2026",
+        "bbox": {
+          "x": 125,
+          "y": 400,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e22",
+        "tag": "button",
+        "role": "button",
+        "label": "17 Desember 2026",
+        "bbox": {
+          "x": 173,
+          "y": 400,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e23",
+        "tag": "button",
+        "role": "button",
+        "label": "18 Desember 2026",
+        "bbox": {
+          "x": 221,
+          "y": 400,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e24",
+        "tag": "button",
+        "role": "button",
+        "label": "19 Desember 2026",
+        "bbox": {
+          "x": 269,
+          "y": 400,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e25",
+        "tag": "button",
+        "role": "button",
+        "label": "20 Desember 2026",
+        "bbox": {
+          "x": 317,
+          "y": 400,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e26",
+        "tag": "button",
+        "role": "button",
+        "label": "21 Desember 2026",
+        "bbox": {
+          "x": 29,
+          "y": 448,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e27",
+        "tag": "button",
+        "role": "button",
+        "label": "22 Desember 2026",
+        "bbox": {
+          "x": 77,
+          "y": 448,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e28",
+        "tag": "button",
+        "role": "button",
+        "label": "23 Desember 2026",
+        "bbox": {
+          "x": 125,
+          "y": 448,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e29",
+        "tag": "button",
+        "role": "button",
+        "label": "24 Desember 2026",
+        "bbox": {
+          "x": 173,
+          "y": 448,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e30",
+        "tag": "button",
+        "role": "button",
+        "label": "25 Desember 2026",
+        "bbox": {
+          "x": 221,
+          "y": 448,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e31",
+        "tag": "button",
+        "role": "button",
+        "label": "26 Desember 2026",
+        "bbox": {
+          "x": 269,
+          "y": 448,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e32",
+        "tag": "button",
+        "role": "button",
+        "label": "27 Desember 2026",
+        "bbox": {
+          "x": 317,
+          "y": 448,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e33",
+        "tag": "button",
+        "role": "button",
+        "label": "28 Desember 2026",
+        "bbox": {
+          "x": 29,
+          "y": 496,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e34",
+        "tag": "button",
+        "role": "button",
+        "label": "29 Desember 2026",
+        "bbox": {
+          "x": 77,
+          "y": 496,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e35",
+        "tag": "button",
+        "role": "button",
+        "label": "30 Desember 2026",
+        "bbox": {
+          "x": 125,
+          "y": 496,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e36",
+        "tag": "button",
+        "role": "button",
+        "label": "31 Desember 2026",
+        "bbox": {
+          "x": 173,
+          "y": 496,
+          "w": 44,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e37",
+        "tag": "button",
+        "role": "button",
+        "label": "Tampilkan semua",
+        "bbox": {
+          "x": 231,
+          "y": 580,
+          "w": 128,
+          "h": 44
+        }
+      },
+      {
+        "ref": "e38",
+        "tag": "button",
+        "role": "button",
+        "label": "Belajar 19:40 Eksperimen bikin kopi pour-over pakai rasio 1:15 di rumah, ternyata suhu air",
+        "bbox": {
+          "x": 17,
+          "y": 679,
+          "w": 356,
+          "h": 121
+        }
+      },
+      {
+        "ref": "e39",
+        "tag": "button",
+        "role": "button",
+        "label": "Hari ini",
+        "bbox": {
+          "x": 0,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      },
+      {
+        "ref": "e40",
+        "tag": "button",
+        "role": "button",
+        "label": "Jejak",
+        "bbox": {
+          "x": 130,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      },
+      {
+        "ref": "e41",
+        "tag": "button",
+        "role": "button",
+        "label": "Prinsip",
+        "bbox": {
+          "x": 260,
+          "y": 788,
+          "w": 130,
+          "h": 56
+        }
+      }
+    ]
+  }
+}
