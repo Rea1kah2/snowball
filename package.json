@@ -1,0 +1,11 @@
+{
+  "name": "snowball",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Snowball — Sedikit demi sedikit, lama-lama jadi kamu.",
+  "scripts": {
+    "dev": "python3 -m http.server 5173",
+    "test": "node --test tests/*.test.js"
+  }
+}

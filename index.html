@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Snowball — Sedikit demi sedikit, lama-lama jadi kamu.</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#F6F7F8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B0B0B" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Snowball">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.35"/>
+          <circle cx="12" cy="12" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.65"/>
+          <circle cx="12" cy="12" r="3.2" fill="currentColor"/>
+        </svg>
+        <span class="brand-name">Snowball</span>
+      </div>
+      <div class="top-actions">
+        <span id="sync-status" class="sync-status">Lokal aja</span>
+        <button id="btn-settings" class="icon-btn" type="button" aria-label="Pengaturan">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="main-canvas">
+      <div class="screen-head">
+        <h1 id="screen-title" class="screen-title">Hari ini</h1>
+        <p id="screen-subtitle" class="screen-subtitle"></p>
+      </div>
+
+      <!-- TAB 1: HARI INI -->
+      <section id="tab-today" class="tab-panel" aria-label="Hari ini">
+        <div class="panel snowball-panel">
+          <div class="snowball-visual" aria-hidden="true">
+            <svg id="snowball-svg" viewBox="0 0 88 88" width="76" height="76">
+              <circle class="sb-ring sb-ring-3" cx="44" cy="44" r="40"/>
+              <circle class="sb-ring sb-ring-2" cx="44" cy="44" r="28"/>
+              <circle id="snowball-core" class="sb-core" cx="44" cy="44" r="10"/>
+            </svg>
+          </div>
+          <div class="snowball-meta">
+            <div class="snowball-count-row">
+              <span id="snowball-count" class="snowball-count num">0</span>
+              <span class="snowball-unit">catatan</span>
+            </div>
+            <p id="snowball-copy" class="snowball-copy">Mulai dari satu catatan kecil hari ini.</p>
+            <p id="snowball-days" class="snowball-days num">0 hari aktif</p>
+          </div>
+        </div>
+
+        <div class="section-block">
+          <h2 class="section-heading">Pilih yang mau kamu catat</h2>
+          <div class="panel choice-list">
+            <button class="choice-row" type="button" data-note-type="learned">
+              <span class="choice-copy">
+                <span class="choice-title">Belajar apa hari ini?</span>
+                <span class="choice-hint">Insight baru, bacaan, atau pelajaran kecil</span>
+              </span>
+              <span class="choice-plus" aria-hidden="true">+</span>
+            </button>
+            <button class="choice-row" type="button" data-note-type="good">
+              <span class="choice-copy">
+                <span class="choice-title">Udah berbuat baik apa?</span>
+                <span class="choice-hint">Kebaikan kecil buat orang lain atau dirimu</span>
+              </span>
+              <span class="choice-plus" aria-hidden="true">+</span>
+            </button>
+            <button class="choice-row" type="button" data-note-type="better">
+              <span class="choice-copy">
+                <span class="choice-title">1% lebih baik di mana?</span>
+                <span class="choice-hint">Satu peningkatan kecil dibanding kemarin</span>
+              </span>
+              <span class="choice-plus" aria-hidden="true">+</span>
+            </button>
+          </div>
+
+          <button id="btn-go-deeper" class="deeper-btn" type="button">
+            <span class="deeper-copy">
+              <span class="deeper-title">Go deeper</span>
+              <span class="deeper-hint">Refleksi lewat 1 dari 6 prinsip Buffett</span>
+            </span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="section-block">
+          <div class="section-header-row">
+            <h2 class="section-heading">Catatan hari ini</h2>
+            <span id="today-count-badge" class="section-meta num">0</span>
+          </div>
+          <div id="today-notes" class="panel notes-panel"></div>
+        </div>
+      </section>
+
+      <!-- TAB 2: JEJAK -->
+      <section id="tab-jejak" class="tab-panel" aria-label="Jejak" hidden>
+        <div class="segmented" role="tablist" aria-label="Tampilan Jejak">
+          <button id="seg-timeline" class="seg-btn active" type="button" role="tab" aria-selected="true" data-jejak-mode="timeline">Timeline</button>
+          <button id="seg-weekly" class="seg-btn" type="button" role="tab" aria-selected="false" data-jejak-mode="weekly">Mingguan</button>
+        </div>
+
+        <div id="jejak-timeline">
+          <div class="panel calendar-panel">
+            <div class="cal-header">
+              <button id="cal-prev" class="icon-btn compact" type="button" aria-label="Bulan sebelumnya">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <div class="cal-title-wrap">
+                <span id="cal-month-label" class="cal-month"></span>
+                <span id="cal-month-summary" class="cal-summary num"></span>
+              </div>
+              <button id="cal-next" class="icon-btn compact" type="button" aria-label="Bulan berikutnya">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+            <div class="cal-weekdays" aria-hidden="true">
+              <span>Sen</span><span>Sel</span><span>Rab</span><span>Kam</span><span>Jum</span><span>Sab</span><span>Min</span>
+            </div>
+            <div id="cal-grid" class="cal-grid"></div>
+          </div>
+
+          <div id="cal-filter-bar" class="filter-bar" hidden>
+            <span id="cal-filter-label" class="filter-label"></span>
+            <button id="cal-filter-clear" class="text-btn" type="button">Tampilkan semua</button>
+          </div>
+
+          <div id="timeline-list" class="timeline-list"></div>
+        </div>
+
+        <div id="jejak-weekly" hidden>
+          <div class="panel week-nav-panel">
+            <button id="week-prev" class="icon-btn compact" type="button" aria-label="Minggu sebelumnya">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="week-nav-center">
+              <span id="week-range-label" class="week-range"></span>
+              <span id="week-stats-label" class="week-stats num"></span>
+            </div>
+            <button id="week-next" class="icon-btn compact" type="button" aria-label="Minggu berikutnya">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+
+          <div class="panel review-panel">
+            <label for="weekly-reflection" class="review-prompt">Apa yang nge-compound minggu ini? Apa yang masuk tumpukan too-hard?</label>
+            <textarea id="weekly-reflection" class="field-textarea" rows="4" placeholder="Tulis refleksi singkat buat nutup minggu ini..."></textarea>
+            <div class="review-actions">
+              <span id="weekly-save-status" class="save-status"></span>
+              <button id="btn-save-review" class="btn-primary" type="button">Simpan refleksi</button>
+            </div>
+          </div>
+
+          <div class="section-block">
+            <h2 class="section-heading">Catatan minggu ini</h2>
+            <div id="week-notes" class="panel notes-panel"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: PRINSIP -->
+      <section id="tab-prinsip" class="tab-panel" aria-label="Prinsip" hidden>
+        <div id="principles-list" class="panel principles-list"></div>
+      </section>
+    </main>
+
+    <nav class="tab-bar" aria-label="Navigasi utama">
+      <button class="tab-btn active" type="button" data-tab="today" aria-current="page">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+        <span>Hari ini</span>
+      </button>
+      <button class="tab-btn" type="button" data-tab="jejak">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="18" rx="2"/>
+          <line x1="16" y1="2" x2="16" y2="6"/>
+          <line x1="8" y1="2" x2="8" y2="6"/>
+          <line x1="3" y1="10" x2="21" y2="10"/>
+        </svg>
+        <span>Jejak</span>
+      </button>
+      <button class="tab-btn" type="button" data-tab="prinsip">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span>Prinsip</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- MODAL BACKDROP + SHEETS -->
+  <div id="sheet-backdrop" class="sheet-backdrop" hidden></div>
+
+  <!-- Sheet 1: Note Composer / Editor -->
+  <div id="sheet-note" class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-note-title" hidden>
+    <div class="sheet-header">
+      <h2 id="sheet-note-title" class="sheet-title">Catatan</h2>
+      <button class="icon-btn compact" type="button" data-close-sheet aria-label="Tutup">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <p id="sheet-note-prompt" class="sheet-prompt"></p>
+    <form id="form-note" class="sheet-form">
+      <label for="input-note-text" class="sr-only">Isi catatan</label>
+      <textarea id="input-note-text" class="field-textarea" rows="5" placeholder="Tulis singkat aja, gak perlu rapi..." required></textarea>
+      <p id="note-error" class="form-error" hidden></p>
+      <div id="delete-confirm-box" class="confirm-box" hidden>
+        <p class="confirm-text">Yakin hapus catatan ini?</p>
+        <div class="confirm-actions">
+          <button id="btn-cancel-delete" class="btn-secondary" type="button">Batal</button>
+          <button id="btn-confirm-delete" class="btn-danger" type="button">Ya, hapus</button>
+        </div>
+      </div>
+      <div class="sheet-footer">
+        <button id="btn-delete-note" class="text-btn danger" type="button" hidden>Hapus</button>
+        <div class="sheet-footer-right">
+          <button class="btn-secondary" type="button" data-close-sheet>Batal</button>
+          <button id="btn-save-note" class="btn-primary" type="submit">Simpan</button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <!-- Sheet 2: Go Deeper Principle Picker -->
+  <div id="sheet-deeper" class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-deeper-title" hidden>
+    <div class="sheet-header">
+      <h2 id="sheet-deeper-title" class="sheet-title">Pilih prinsip buat refleksi</h2>
+      <button class="icon-btn compact" type="button" data-close-sheet aria-label="Tutup">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <p class="sheet-prompt">Pilih satu prinsip yang lagi kerasa relevan hari ini.</p>
+    <div id="deeper-picker-list" class="picker-list"></div>
+  </div>
+
+  <!-- Sheet 3: Principle Detail -->
+  <div id="sheet-principle" class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-principle-title" hidden>
+    <div class="sheet-header">
+      <h2 id="sheet-principle-title" class="sheet-title"></h2>
+      <button class="icon-btn compact" type="button" data-close-sheet aria-label="Tutup">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <p id="sheet-principle-practice" class="principle-practice"></p>
+    <blockquote class="principle-quote-box">
+      <p id="sheet-principle-quote" class="principle-quote"></p>
+      <footer id="sheet-principle-source" class="principle-source"></footer>
+    </blockquote>
+    <div class="sheet-footer">
+      <button class="btn-secondary" type="button" data-close-sheet>Tutup</button>
+      <button id="btn-reflect-principle" class="btn-primary" type="button">Pakai buat refleksi</button>
+    </div>
+  </div>
+
+  <!-- Sheet 4: Settings -->
+  <div id="sheet-settings" class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-settings-title" hidden>
+    <div class="sheet-header">
+      <h2 id="sheet-settings-title" class="sheet-title">Pengaturan</h2>
+      <button class="icon-btn compact" type="button" data-close-sheet aria-label="Tutup">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="settings-section">
+      <h3 class="settings-heading">Sambungin ke cloud</h3>
+      <p id="settings-sync-desc" class="settings-desc">Catatanmu tersimpan lokal di HP ini. Masukkan passcode kalau mau sync ke server pribadimu.</p>
+      <div id="sync-disconnected-box">
+        <label for="input-passcode" class="field-label">Passcode</label>
+        <div class="inline-field">
+          <input id="input-passcode" class="field-input" type="password" autocomplete="off" placeholder="Masukkan passcode">
+          <button id="btn-connect-sync" class="btn-primary" type="button">Sambungin</button>
+        </div>
+      </div>
+      <div id="sync-connected-box" hidden>
+        <div class="connected-actions">
+          <button id="btn-sync-now" class="btn-secondary" type="button">Sync sekarang</button>
+          <button id="btn-disconnect-sync" class="text-btn danger" type="button">Putuskan sync</button>
+        </div>
+      </div>
+      <p id="sync-error" class="form-error" hidden></p>
+    </div>
+
+    <div class="settings-section">
+      <h3 class="settings-heading">Backup lokal</h3>
+      <p class="settings-desc">Simpan salinan catatan ke file JSON atau gabungkan backup lama tanpa menghapus catatan yang sudah ada.</p>
+      <div class="backup-actions">
+        <button id="btn-export" class="btn-secondary" type="button">Export JSON</button>
+        <button id="btn-import" class="btn-secondary" type="button">Import JSON</button>
+        <input id="input-import-file" type="file" accept="application/json,.json" hidden>
+      </div>
+    </div>
+
+    <div class="settings-section">
+      <h3 class="settings-heading">Tentang Snowball</h3>
+      <p class="settings-tagline">Sedikit demi sedikit, lama-lama jadi kamu.</p>
+      <p class="settings-desc">Jurnal harian lokal-dulu yang terinspirasi dari 6 prinsip Warren Buffett. Tanpa leaderboard, tanpa streak yang bikin stres.</p>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

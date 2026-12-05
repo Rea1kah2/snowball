@@ -1,0 +1,7 @@
+.vercel
+.env
+.env.*
+node_modules
+.DS_Store
+.taste-skill
+.ut/**/browser-profile
